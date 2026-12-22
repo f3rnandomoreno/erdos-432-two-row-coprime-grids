@@ -146,3 +146,12 @@ n=146 L=2741  T2(L-1)>=n:no (nodos 229135146)  T2(L)>=n:SI d=210 (nodos 2562919)
 n=147 L=2749  T2(L-1)>=n:no (nodos 219711461)  T2(L)>=n:SI d=210 (nodos 2348784)
 n=148 L=2767  T2(L-1)>=n:no (nodos 245043587)  T2(L)>=n:SI d=210 (nodos 2703143)
 n=149 L=2789  T2(L-1)>=n:no (nodos 270193773)  T2(L)>=n:SI d=210 (nodos 2977974)
+n=150 L=2857  T2(L-1)>=n:no (nodos 401913129)  T2(L)>=n:SI d=420 (nodos 439805174)
+n=151 L=2861  T2(L-1)>=n:no (nodos 1428)  T2(L)>=n:SI d=420 (nodos 264)
+n=152 L=2879  T2(L-1)>=n:no (nodos 1437)  T2(L)>=n:SI d=420 (nodos 264)
+n=153 L=2887  T2(L-1)>=n:no (nodos 1441)  T2(L)>=n:SI d=420 (nodos 264)
+n=154 L=2897  T2(L-1)>=n:no (nodos 1446)  T2(L)>=n:SI d=420 (nodos 264)
+n=155 L=2939  T2(L-1)>=n:no (nodos 1467)  T2(L)>=n:SI d=210 (nodos 186)
+n=156 L=2963  T2(L-1)>=n:no (nodos 1479)  T2(L)>=n:SI d=210 (nodos 191)
+FIN discrepancias=0 nodos_totales=3616070047
+nice -n 15 ./dec check --nodom < tabla_nL.txt  2373,74s user 2,36s system 99% cpu 39:36,53 total
