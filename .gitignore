@@ -1,9 +1,9 @@
-t2
-dec
-mb
-generic
-pack
-l432b
+/structured/t2
+/referee/dec
+/referee/methodB/mb
+/referee/controls/generic
+/packing/pack
+/clique/l432b
 *.o
 .DS_Store
 __pycache__/
