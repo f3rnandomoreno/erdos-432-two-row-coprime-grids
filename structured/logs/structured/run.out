@@ -1,0 +1,1 @@
+nice -n 15 ./t2 sweep logs/structured 2999  48,48s user 0,46s system 99% cpu 48,955 total

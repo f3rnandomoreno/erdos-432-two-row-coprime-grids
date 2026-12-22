@@ -1,0 +1,2 @@
+ablation: noVC=1 noDom=0
+y=1200 b=74 E(75)=0 dtried=0 nodes=0 sec=0.000 cum=1.6

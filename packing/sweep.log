@@ -1,0 +1,386 @@
+NO x=3 n=2 nodes=0 t=0s
+NO x=5 n=2 nodes=1 t=0s
+NO x=7 n=2 nodes=2 t=0s
+NO x=9 n=2 nodes=2 t=0s
+YES x=11 n=2 d=2 nodes=2 v: 5 9 t=0s
+RESULT n=2 L_n=11
+NO x=11 n=3 nodes=4 t=0s
+NO x=13 n=3 nodes=5 t=0s
+NO x=15 n=3 nodes=3 t=0s
+YES x=17 n=3 d=4 nodes=4 v: 5 7 13 t=0s
+RESULT n=3 L_n=17
+NO x=17 n=4 nodes=7 t=0s
+NO x=19 n=4 nodes=8 t=0s
+NO x=21 n=4 nodes=5 t=0s
+YES x=23 n=4 d=4 nodes=5 v: 5 7 13 19 t=0s
+RESULT n=4 L_n=23
+NO x=23 n=5 nodes=10 t=0s
+NO x=25 n=5 nodes=9 t=0s
+NO x=27 n=5 nodes=8 t=0s
+NO x=29 n=5 nodes=13 t=0s
+YES x=31 n=5 d=2 nodes=8 v: 7 11 17 23 29 t=0s
+RESULT n=5 L_n=31
+NO x=31 n=6 nodes=14 t=0s
+NO x=33 n=6 nodes=9 t=0s
+NO x=35 n=6 nodes=11 t=0s
+NO x=37 n=6 nodes=17 t=0s
+NO x=39 n=6 nodes=11 t=0s
+YES x=41 n=6 d=4 nodes=8 v: 7 13 19 25 27 37 t=0s
+RESULT n=6 L_n=41
+NO x=41 n=7 nodes=19 t=0s
+NO x=43 n=7 nodes=20 t=0s
+NO x=45 n=7 nodes=11 t=0s
+YES x=47 n=7 d=4 nodes=9 v: 7 13 19 25 27 37 43 t=0s
+RESULT n=7 L_n=47
+NO x=47 n=8 nodes=22 t=0s
+NO x=49 n=8 nodes=20 t=0s
+NO x=51 n=8 nodes=15 t=0s
+NO x=53 n=8 nodes=25 t=0s
+NO x=55 n=8 nodes=19 t=0s
+NO x=57 n=8 nodes=17 t=0s
+NO x=59 n=8 nodes=35 t=0s
+NO x=61 n=8 nodes=79 t=0s
+NO x=63 n=8 nodes=17 t=0s
+NO x=65 n=8 nodes=25 t=0s
+YES x=67 n=8 d=6 nodes=12 v: 11 13 23 25 41 43 53 61 t=0s
+RESULT n=8 L_n=67
+NO x=67 n=9 nodes=45 t=0s
+NO x=69 n=9 nodes=21 t=0s
+NO x=71 n=9 nodes=68 t=0s
+NO x=73 n=9 nodes=158 t=0s
+NO x=75 n=9 nodes=19 t=0s
+NO x=77 n=9 nodes=37 t=0s
+YES x=79 n=9 d=6 nodes=23 v: 11 23 31 41 43 53 61 65 73 t=0s
+RESULT n=9 L_n=79
+NO x=79 n=10 nodes=96 t=0s
+NO x=81 n=10 nodes=38 t=0s
+YES x=83 n=10 d=12 nodes=88 v: 11 13 17 19 37 41 47 61 67 71 t=0s
+RESULT n=10 L_n=83
+NO x=83 n=11 nodes=51 t=0s
+NO x=85 n=11 nodes=31 t=0s
+NO x=87 n=11 nodes=27 t=0s
+NO x=89 n=11 nodes=101 t=0s
+NO x=91 n=11 nodes=39 t=0s
+NO x=93 n=11 nodes=31 t=0s
+NO x=95 n=11 nodes=35 t=0s
+NO x=97 n=11 nodes=203 t=0s
+NO x=99 n=11 nodes=29 t=0s
+YES x=101 n=11 d=12 nodes=175 v: 7 11 13 17 31 41 47 61 67 71 89 t=0s
+RESULT n=11 L_n=101
+NO x=101 n=12 nodes=101 t=0s
+NO x=103 n=12 nodes=200 t=0s
+NO x=105 n=12 nodes=23 t=0s
+YES x=107 n=12 d=6 nodes=129 v: 13 17 25 37 41 53 61 71 73 83 97 101 t=0s
+RESULT n=12 L_n=107
+NO x=107 n=13 nodes=138 t=0s
+NO x=109 n=13 nodes=189 t=0s
+NO x=111 n=13 nodes=37 t=0s
+NO x=113 n=13 nodes=478 t=0s
+NO x=115 n=13 nodes=75 t=0s
+NO x=117 n=13 nodes=37 t=1s
+NO x=119 n=13 nodes=105 t=0s
+NO x=121 n=13 nodes=249 t=0s
+NO x=123 n=13 nodes=53 t=0s
+NO x=125 n=13 nodes=167 t=0s
+YES x=127 n=13 d=6 nodes=145 v: 13 23 25 37 41 53 61 73 83 101 103 113 121 t=0s
+RESULT n=13 L_n=127
+NO x=127 n=14 nodes=241 t=0s
+NO x=129 n=14 nodes=45 t=0s
+YES x=131 n=14 d=18 nodes=383 v: 5 13 19 29 41 43 49 53 79 83 89 103 109 113 t=0s
+RESULT n=14 L_n=131
+NO x=131 n=15 nodes=149 t=0s
+NO x=133 n=15 nodes=55 t=0s
+NO x=135 n=15 nodes=35 t=0s
+NO x=137 n=15 nodes=242 t=0s
+NO x=139 n=15 nodes=531 t=0s
+NO x=141 n=15 nodes=55 t=0s
+NO x=143 n=15 nodes=147 t=0s
+NO x=145 n=15 nodes=141 t=0s
+NO x=147 n=15 nodes=41 t=0s
+YES x=149 n=15 d=10 nodes=93 v: 13 17 19 31 37 43 49 61 73 79 97 103 121 127 139 t=0s
+RESULT n=15 L_n=149
+NO x=149 n=16 nodes=276 t=0s
+NO x=151 n=16 nodes=547 t=0s
+NO x=153 n=16 nodes=53 t=0s
+NO x=155 n=16 nodes=87 t=0s
+NO x=157 n=16 nodes=1597 t=0s
+NO x=159 n=16 nodes=89 t=0s
+NO x=161 n=16 nodes=121 t=0s
+NO x=163 n=16 nodes=3256 t=0s
+NO x=165 n=16 nodes=39 t=0s
+YES x=167 n=16 d=10 nodes=703 v: 13 19 31 37 43 49 61 73 79 97 103 121 127 139 153 157 t=0s
+RESULT n=16 L_n=167
+NO x=167 n=17 nodes=990 t=0s
+NO x=169 n=17 nodes=665 t=0s
+NO x=171 n=17 nodes=69 t=0s
+YES x=173 n=17 d=10 nodes=1414 v: 13 17 19 31 37 43 49 61 73 79 97 103 121 127 139 157 163 t=0s
+RESULT n=17 L_n=173
+NO x=173 n=18 nodes=637 t=0s
+NO x=175 n=18 nodes=67 t=0s
+NO x=177 n=18 nodes=87 t=0s
+NO x=179 n=18 nodes=1439 t=0s
+NO x=181 n=18 nodes=2530 t=0s
+NO x=183 n=18 nodes=125 t=0s
+NO x=185 n=18 nodes=613 t=0s
+NO x=187 n=18 nodes=362 t=0s
+NO x=189 n=18 nodes=53 t=0s
+YES x=191 n=18 d=10 nodes=489 v: 19 31 37 43 59 61 73 79 97 103 109 121 127 139 157 163 169 181 t=0s
+RESULT n=18 L_n=191
+NO x=191 n=19 nodes=1392 t=0s
+NO x=193 n=19 nodes=3621 t=0s
+NO x=195 n=19 nodes=47 t=0s
+YES x=197 n=19 d=18 nodes=2867 v: 19 23 29 43 49 53 79 83 89 103 109 113 137 139 149 151 163 173 179 t=0s
+RESULT n=19 L_n=197
+NO x=197 n=20 nodes=1570 t=0s
+NO x=199 n=20 nodes=2885 t=0s
+NO x=201 n=20 nodes=111 t=0s
+NO x=203 n=20 nodes=455 t=0s
+NO x=205 n=20 nodes=269 t=0s
+NO x=207 n=20 nodes=91 t=0s
+NO x=209 n=20 nodes=463 t=0s
+YES x=211 n=20 d=18 nodes=6155 v: 5 13 19 29 41 43 49 53 79 83 89 103 109 113 139 149 173 179 181 193 t=0s
+RESULT n=20 L_n=211
+NO x=211 n=21 nodes=2495 t=0s
+NO x=213 n=21 nodes=103 t=0s
+NO x=215 n=21 nodes=191 t=0s
+NO x=217 n=21 nodes=175 t=0s
+NO x=219 n=21 nodes=97 t=0s
+NO x=221 n=21 nodes=159 t=0s
+NO x=223 n=21 nodes=3716 t=0s
+NO x=225 n=21 nodes=59 t=0s
+NO x=227 n=21 nodes=4643 t=0s
+NO x=229 n=21 nodes=12490 t=0s
+NO x=231 n=21 nodes=59 t=0s
+NO x=233 n=21 nodes=28771 t=0s
+NO x=235 n=21 nodes=1527 t=0s
+NO x=237 n=21 nodes=361 t=0s
+NO x=239 n=21 nodes=57982 t=0s
+YES x=241 n=21 d=12 nodes=10581 v: 11 17 19 37 41 47 61 67 71 89 97 113 127 137 151 157 167 181 211 227 229 t=0s
+RESULT n=21 L_n=241
+NO x=241 n=22 nodes=34610 t=0s
+NO x=243 n=22 nodes=530 t=0s
+NO x=245 n=22 nodes=369 t=0s
+NO x=247 n=22 nodes=4755 t=0s
+NO x=249 n=22 nodes=385 t=0s
+YES x=251 n=22 d=18 nodes=28509 v: 19 29 41 43 49 53 79 83 89 103 109 113 137 139 149 163 173 179 193 221 223 233 t=0s
+RESULT n=22 L_n=251
+NO x=251 n=23 nodes=16358 t=0s
+NO x=253 n=23 nodes=1494 t=0s
+NO x=255 n=23 nodes=63 t=0s
+YES x=257 n=23 d=18 nodes=9921 v: 19 29 41 43 49 53 79 83 89 103 109 113 137 139 149 151 163 173 179 193 223 233 239 t=0s
+RESULT n=23 L_n=257
+NO x=257 n=24 nodes=11023 t=0s
+NO x=259 n=24 nodes=837 t=0s
+NO x=261 n=24 nodes=143 t=0s
+NO x=263 n=24 nodes=20264 t=0s
+NO x=265 n=24 nodes=1423 t=0s
+NO x=267 n=24 nodes=307 t=0s
+NO x=269 n=24 nodes=66902 t=0s
+YES x=271 n=24 d=30 nodes=11470 v: 13 17 23 31 41 59 67 73 79 83 101 107 121 127 149 163 167 173 181 199 227 233 239 241 t=0s
+RESULT n=24 L_n=271
+NO x=271 n=25 nodes=10388 t=0s
+NO x=273 n=25 nodes=71 t=0s
+NO x=275 n=25 nodes=995 t=0s
+NO x=277 n=25 nodes=21036 t=0s
+NO x=279 n=25 nodes=287 t=0s
+YES x=281 n=25 d=30 nodes=25484 v: 17 23 31 37 41 43 59 79 83 97 101 107 121 149 163 167 173 181 199 227 233 239 241 247 251 t=0s
+RESULT n=25 L_n=281
+NO x=281 n=26 nodes=16556 t=0s
+NO x=283 n=26 nodes=23037 t=0s
+NO x=285 n=26 nodes=71 t=0s
+NO x=287 n=26 nodes=3009 t=0s
+NO x=289 n=26 nodes=13723 t=0s
+NO x=291 n=26 nodes=449 t=0s
+NO x=293 n=26 nodes=99252 t=0s
+NO x=295 n=26 nodes=5117 t=0s
+NO x=297 n=26 nodes=135 t=0s
+NO x=299 n=26 nodes=5991 t=0s
+NO x=301 n=26 nodes=9707 t=0s
+NO x=303 n=26 nodes=675 t=0s
+NO x=305 n=26 nodes=4691 t=0s
+YES x=307 n=26 d=30 nodes=120854 v: 13 17 23 31 37 41 59 73 79 83 97 101 107 121 149 163 167 181 199 203 227 239 241 251 263 277 t=1s
+RESULT n=26 L_n=307
+NO x=307 n=27 nodes=38137 t=0s
+NO x=309 n=27 nodes=299 t=0s
+NO x=311 n=27 nodes=43562 t=0s
+YES x=313 n=27 d=30 nodes=52601 v: 13 17 23 31 37 41 59 73 79 83 97 101 107 121 149 163 167 181 199 203 227 239 241 251 263 277 283 t=0s
+RESULT n=27 L_n=313
+NO x=313 n=28 nodes=28185 t=0s
+NO x=315 n=28 nodes=71 t=0s
+NO x=317 n=28 nodes=58269 t=0s
+NO x=319 n=28 nodes=7154 t=0s
+NO x=321 n=28 nodes=549 t=0s
+NO x=323 n=28 nodes=8198 t=0s
+NO x=325 n=28 nodes=1057 t=0s
+NO x=327 n=28 nodes=565 t=0s
+NO x=329 n=28 nodes=3524 t=0s
+NO x=331 n=28 nodes=105370 t=0s
+NO x=333 n=28 nodes=441 t=0s
+NO x=335 n=28 nodes=16795 t=0s
+NO x=337 n=28 nodes=378873 t=0s
+NO x=339 n=28 nodes=1095 t=0s
+NO x=341 n=28 nodes=68990 t=0s
+NO x=343 n=28 nodes=42549 t=0s
+NO x=345 n=28 nodes=87 t=0s
+YES x=347 n=28 d=30 nodes=82970 v: 17 23 29 31 37 41 73 79 83 97 101 107 121 139 149 163 167 181 199 227 233 239 241 251 277 283 301 317 t=0s
+RESULT n=28 L_n=347
+NO x=347 n=29 nodes=282710 t=0s
+NO x=349 n=29 nodes=418139 t=1s
+NO x=351 n=29 nodes=245 t=0s
+NO x=353 n=29 nodes=451014 t=0s
+NO x=355 n=29 nodes=38401 t=0s
+NO x=357 n=29 nodes=95 t=0s
+NO x=359 n=29 nodes=999692 t=1s
+YES x=361 n=29 d=30 nodes=176847 v: 13 17 23 31 37 41 59 73 79 83 97 101 107 121 149 163 167 181 199 203 227 239 241 251 263 277 283 317 331 t=0s
+RESULT n=29 L_n=361
+NO x=361 n=30 nodes=134708 t=0s
+NO x=363 n=30 nodes=225 t=0s
+NO x=365 n=30 nodes=15939 t=0s
+YES x=367 n=30 d=30 nodes=216436 v: 17 23 31 41 59 67 73 79 83 101 107 127 139 149 151 167 193 199 211 227 233 239 251 271 277 283 317 319 331 337 t=0s
+RESULT n=30 L_n=367
+NO x=367 n=31 nodes=241394 t=0s
+NO x=369 n=31 nodes=503 t=0s
+NO x=371 n=31 nodes=4963 t=0s
+NO x=373 n=31 nodes=602705 t=0s
+NO x=375 n=31 nodes=99 t=0s
+NO x=377 n=31 nodes=23087 t=0s
+YES x=379 n=31 d=30 nodes=558924 v: 13 17 23 31 37 41 59 73 79 83 97 101 107 121 149 163 167 181 199 227 233 239 241 251 277 283 317 331 337 343 349 t=1s
+RESULT n=31 L_n=379
+NO x=379 n=32 nodes=214344 t=0s
+NO x=381 n=32 nodes=619 t=0s
+YES x=383 n=32 d=30 nodes=120293 v: 13 17 23 31 37 41 59 73 79 83 97 101 107 121 149 163 167 181 199 227 233 239 241 251 277 283 317 331 337 343 349 353 t=0s
+RESULT n=32 L_n=383
+NO x=383 n=33 nodes=111495 t=0s
+NO x=385 n=33 nodes=131 t=0s
+NO x=387 n=33 nodes=457 t=0s
+YES x=389 n=33 d=30 nodes=48594 v: 13 17 23 31 37 41 59 73 79 83 97 101 107 121 149 163 167 181 199 227 233 239 241 251 277 283 317 331 337 343 349 353 359 t=0s
+RESULT n=33 L_n=389
+NO x=389 n=34 nodes=94512 t=0s
+NO x=391 n=34 nodes=8833 t=0s
+NO x=393 n=34 nodes=429 t=0s
+NO x=395 n=34 nodes=5779 t=0s
+NO x=397 n=34 nodes=152676 t=1s
+NO x=399 n=34 nodes=107 t=0s
+NO x=401 n=34 nodes=111137 t=0s
+NO x=403 n=34 nodes=10496 t=0s
+NO x=405 n=34 nodes=107 t=0s
+NO x=407 n=34 nodes=13552 t=0s
+NO x=409 n=34 nodes=683110 t=0s
+NO x=411 n=34 nodes=751 t=0s
+NO x=413 n=34 nodes=12451 t=0s
+NO x=415 n=34 nodes=21141 t=0s
+NO x=417 n=34 nodes=957 t=0s
+NO x=419 n=34 nodes=1375463 t=1s
+NO x=421 n=34 nodes=1032119 t=1s
+NO x=423 n=34 nodes=1693 t=0s
+NO x=425 n=34 nodes=23785 t=0s
+NO x=427 n=34 nodes=117729 t=0s
+NO x=429 n=34 nodes=121 t=0s
+YES x=431 n=34 d=30 nodes=478483 v: 17 23 31 41 59 67 73 79 83 101 107 127 139 149 151 167 193 199 211 227 233 239 251 271 277 283 317 319 331 337 353 359 379 401 t=1s
+RESULT n=34 L_n=431
+NO x=431 n=35 nodes=2468461 t=1s
+NO x=433 n=35 nodes=997012 t=1s
+NO x=435 n=35 nodes=111 t=0s
+NO x=437 n=35 nodes=121845 t=0s
+YES x=439 n=35 d=30 nodes=1479336 v: 17 23 31 37 41 43 59 79 83 97 101 107 121 139 149 163 167 173 181 199 227 233 239 241 251 277 283 317 331 337 349 353 389 401 409 t=1s
+RESULT n=35 L_n=439
+NO x=439 n=36 nodes=1714302 t=2s
+NO x=441 n=36 nodes=141 t=0s
+NO x=443 n=36 nodes=761006 t=0s
+NO x=445 n=36 nodes=43889 t=0s
+NO x=447 n=36 nodes=2163 t=0s
+YES x=449 n=36 d=30 nodes=1384363 v: 17 23 31 37 41 43 59 79 83 97 101 107 121 139 149 163 167 173 181 199 227 233 239 241 251 277 283 317 331 337 349 353 359 401 409 419 t=2s
+RESULT n=36 L_n=449
+NO x=449 n=37 nodes=1138659 t=0s
+NO x=451 n=37 nodes=271774 t=1s
+NO x=453 n=37 nodes=2271 t=0s
+NO x=455 n=37 nodes=195 t=0s
+NO x=457 n=37 nodes=831878 t=1s
+NO x=459 n=37 nodes=803 t=0s
+NO x=461 n=37 nodes=5107974 t=4s
+YES x=463 n=37 d=30 nodes=1940633 v: 17 23 31 37 41 43 59 79 83 97 101 107 121 139 149 163 167 173 181 199 227 233 239 241 251 277 283 317 331 337 349 353 359 409 419 431 433 t=1s
+RESULT n=37 L_n=463
+NO x=463 n=38 nodes=4096319 t=4s
+NO x=465 n=38 nodes=119 t=0s
+NO x=467 n=38 nodes=1893519 t=1s
+NO x=469 n=38 nodes=91540 t=1s
+NO x=471 n=38 nodes=3069 t=0s
+NO x=473 n=38 nodes=1451439 t=1s
+NO x=475 n=38 nodes=48143 t=0s
+NO x=477 n=38 nodes=2965 t=0s
+NO x=479 n=38 nodes=13226179 t=10s
+NO x=481 n=38 nodes=462586 t=0s
+NO x=483 n=38 nodes=131 t=0s
+NO x=485 n=38 nodes=305323 t=0s
+YES x=487 n=38 d=30 nodes=9578835 v: 17 23 31 41 43 59 67 79 83 101 107 121 127 139 149 163 167 173 181 199 227 233 239 241 251 277 283 317 331 337 349 353 389 409 431 433 449 457 t=5s
+RESULT n=38 L_n=487
+NO x=487 n=39 nodes=13546966 t=8s
+NO x=489 n=39 nodes=3281 t=0s
+YES x=491 n=39 d=30 nodes=5295044 v: 17 23 31 41 43 59 67 79 83 101 107 121 127 139 149 163 167 173 181 199 227 233 239 241 251 277 283 317 331 337 349 353 389 401 409 433 449 457 461 t=2s
+RESULT n=39 L_n=491
+NO x=491 n=40 nodes=8274947 t=5s
+NO x=493 n=40 nodes=174017 t=0s
+NO x=495 n=40 nodes=119 t=0s
+NO x=497 n=40 nodes=287557 t=1s
+NO x=499 n=40 nodes=2695543 t=2s
+NO x=501 n=40 nodes=3621 t=0s
+NO x=503 n=40 nodes=7356092 t=5s
+NO x=505 n=40 nodes=156359 t=0s
+NO x=507 n=40 nodes=699 t=0s
+YES x=509 n=40 d=30 nodes=4034568 v: 17 23 31 41 59 67 73 79 83 101 107 127 139 149 151 163 167 173 199 211 227 233 239 251 277 283 317 331 337 349 353 359 401 409 419 433 457 461 473 479 t=2s
+RESULT n=40 L_n=509
+NO x=509 n=41 nodes=10627148 t=8s
+NO x=511 n=41 nodes=66636 t=0s
+NO x=513 n=41 nodes=1691 t=0s
+NO x=515 n=41 nodes=86933 t=0s
+NO x=517 n=41 nodes=435038 t=0s
+NO x=519 n=41 nodes=2827 t=0s
+NO x=521 n=41 nodes=25197013 t=18s
+NO x=523 n=41 nodes=10995728 t=7s
+NO x=525 n=41 nodes=119 t=0s
+NO x=527 n=41 nodes=910673 t=1s
+YES x=529 n=41 d=42 nodes=10455068 v: 11 29 31 37 41 47 59 61 67 97 107 131 137 151 157 169 181 191 197 215 227 229 241 251 281 307 311 317 331 337 347 367 397 401 419 421 449 457 467 479 487 t=6s
+RESULT n=41 L_n=529
+NO x=529 n=42 nodes=2200255 t=1s
+NO x=531 n=42 nodes=3455 t=0s
+NO x=533 n=42 nodes=652537 t=1s
+NO x=535 n=42 nodes=86501 t=0s
+NO x=537 n=42 nodes=3197 t=0s
+NO x=539 n=42 nodes=46939 t=0s
+NO x=541 n=42 nodes=7648318 t=6s
+NO x=543 n=42 nodes=4895 t=0s
+NO x=545 n=42 nodes=160747 t=0s
+NO x=547 n=42 nodes=19390039 t=15s
+NO x=549 n=42 nodes=5293 t=0s
+NO x=551 n=42 nodes=1474461 t=1s
+NO x=553 n=42 nodes=2950628 t=1s
+NO x=555 n=42 nodes=143 t=0s
+NO x=557 n=42 nodes=25505247 t=17s
+NO x=559 n=42 nodes=3147342 t=3s
+NO x=561 n=42 nodes=207 t=0s
+NO x=563 n=42 nodes=60942795 t=41s
+NO x=565 n=42 nodes=1322141 t=1s
+NO x=567 n=42 nodes=193 t=0s
+NO x=569 n=42 nodes=184688590 t=104s
+NO x=571 n=42 nodes=287908005 t=172s
+NO x=573 n=42 nodes=21645 t=0s
+NO x=575 n=42 nodes=1587569 t=1s
+YES x=577 n=42 d=30 nodes=188999393 v: 17 31 37 41 53 59 73 79 97 101 107 121 139 149 163 167 181 199 227 233 239 241 251 277 283 301 317 337 349 353 359 401 409 419 433 457 461 479 499 521 541 547 t=95s
+RESULT n=42 L_n=577
+NO x=577 n=43 nodes=199915690 t=121s
+NO x=579 n=43 nodes=12169 t=0s
+NO x=581 n=43 nodes=3153415 t=2s
+NO x=583 n=43 nodes=5112242 t=4s
+NO x=585 n=43 nodes=143 t=0s
+YES x=587 n=43 d=30 nodes=110446309 v: 17 23 31 41 59 67 73 79 83 101 107 127 139 149 151 163 167 173 199 211 227 233 239 251 277 283 317 331 337 349 353 359 401 409 419 433 443 457 461 479 541 547 557 t=58s
+RESULT n=43 L_n=587
+NO x=587 n=44 nodes=194324380 t=123s
+NO x=589 n=44 nodes=4684203 t=4s
+NO x=591 n=44 nodes=11131 t=0s
+YES x=593 n=44 d=30 nodes=26173550 v: 17 23 31 41 59 67 73 79 83 101 107 127 139 149 151 163 167 173 199 211 227 233 239 251 277 283 317 331 337 349 353 359 401 409 419 433 443 457 461 479 541 547 557 563 t=22s
+RESULT n=44 L_n=593
+NO x=593 n=45 nodes=204221087 t=136s
+NO x=595 n=45 nodes=567 t=0s
+NO x=597 n=45 nodes=9487 t=0s
+YES x=599 n=45 d=30 nodes=4258368 v: 17 23 31 41 59 67 73 79 83 101 107 127 139 149 151 163 167 173 199 211 227 233 239 251 277 283 317 331 337 349 353 359 401 409 419 433 443 457 461 479 541 547 557 563 569 t=4s
+RESULT n=45 L_n=599

@@ -1,0 +1,107 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{longtable}
+\usepackage{hyperref}
+\emergencystretch=2em
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\title{Two-row coprime grids for Erd\H{o}s Problem 432:\\ exact thresholds $L_n$ for $n\le 156$}
+\author{Fernando Moreno Ruiz\thanks{Produced with AI agents; see Section~\ref{sec:how}.}}
+\date{22 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Erd\H{o}s Problem 432 (Straus) asks how dense $A+B$ can be when the distinct sums are pairwise coprime. The working report of Erd\H{o}s Problem a Day \cite{R} reduces finite two-row instances to a quantity $T_2(x)$, shows that every finite instance extends to an infinite coprime grid, and computes the thresholds $L_n=\min\{x:T_2(x)\ge n\}$ for $n\le40$. We extend the exact table to $n\le 156$, with a witness for every value. Every lower bound is computed by two exact programs written independently, one of them by a referee; for $n\le68$ by programs of three different agents, and for $n\le45$ of four. This is a finite computation; it does not address the asymptotic question.
+\end{abstract}
+
+\section{Definitions}
+Let $\mathbb N=\{1,2,\dots\}$, so that every sum below is at least $2$. Following Lee \cite{L} and the report \cite{R}, a pair of finite sets $G,H\subset\mathbb N$ is a \emph{coprime grid} if the sums $g+h$, $(g,h)\in G\times H$, are distinct and pairwise coprime. $T_2(x)$ is the largest $n$ for which a coprime grid with $|G|=2$, $|H|=n$ and all sums at most $x$ exists. Equivalently \cite{R}, $T_2(x)$ is the largest $n$ for which there are $d>0$ and a set $V\subseteq[2,x-d]$ with $|V|=n$ such that the $2n$ integers $v$, $v+d$ ($v\in V$) are distinct and pairwise coprime: take $d=a_1-a_0$ and $V=a_0+H$ for rows $G=\{a_0,a_1\}$, and conversely $G=\{1,1+d\}$, $H=V-1$. Put
+\[L_n=\min\{x: T_2(x)\ge n\}.\]
+For $n\ge2$, $d$ is even and every $v\in V$ is odd \cite[Lemma in ``Elementary upper bound'']{R}: an odd $d$ puts an even number in every pair, and two even sums are not coprime; then an even $v$ makes $v$ and $v+d$ both even. Hence $2n\le\pi(x)-1$ whenever $T_2(x)\ge n\ge2$. By the extension lemma (\cite{L}; see also \cite{R}), every finite coprime grid with at least two rows and two columns is contained in an infinite coprime grid $(A,B)$, so each witness below gives an actual example for Problem~432 with at least $2n$ coprime sums up to $L_n$.
+
+\section{Result}
+\begin{theorem}\label{thm:main}
+For $41\le n\le 156$ the thresholds $L_n$ are as in Table~\ref{tab:L}. Together with the values $L_2,\dots,L_{40}$ of \cite{R}, which we reproduce, this gives $L_n$ exactly for $2\le n\le 156$.
+\end{theorem}
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{The new thresholds $L_n$, $41\le n\le156$, with the gap $d$ of the witness in \texttt{witnesses.txt}.}\label{tab:L}
+\begin{tabular}{rrr|rrr|rrr|rrr}
+$n$ & $L_n$ & $d$ & $n$ & $L_n$ & $d$ & $n$ & $L_n$ & $d$ & $n$ & $L_n$ & $d$ \\ \hline
+41 & 529 & 42 & 70 & 1063 & 30 & 99 & 1697 & 60 & 128 & 2347 & 210 \\
+42 & 577 & 30 & 71 & 1103 & 42 & 100 & 1723 & 60 & 129 & 2351 & 210 \\
+43 & 587 & 30 & 72 & 1123 & 30 & 101 & 1753 & 60 & 130 & 2371 & 210 \\
+44 & 593 & 30 & 73 & 1151 & 42 & 102 & 1759 & 60 & 131 & 2389 & 210 \\
+45 & 599 & 30 & 74 & 1187 & 90 & 103 & 1801 & 60 & 132 & 2417 & 210 \\
+46 & 631 & 30 & 75 & 1201 & 30 & 104 & 1831 & 210 & 133 & 2477 & 210 \\
+47 & 643 & 30 & 76 & 1217 & 30 & 105 & 1847 & 210 & 134 & 2503 & 210 \\
+48 & 647 & 30 & 77 & 1259 & 30 & 106 & 1867 & 210 & 135 & 2521 & 210 \\
+49 & 683 & 30 & 78 & 1279 & 30 & 107 & 1877 & 210 & 136 & 2543 & 210 \\
+50 & 691 & 30 & 79 & 1291 & 42 & 108 & 1907 & 210 & 137 & 2591 & 210 \\
+51 & 739 & 30 & 80 & 1319 & 30 & 109 & 1931 & 210 & 138 & 2593 & 210 \\
+52 & 751 & 42 & 81 & 1321 & 30 & 110 & 1933 & 210 & 139 & 2609 & 210 \\
+53 & 769 & 42 & 82 & 1327 & 30 & 111 & 1951 & 210 & 140 & 2621 & 210 \\
+54 & 773 & 42 & 83 & 1399 & 30 & 112 & 1993 & 210 & 141 & 2633 & 210 \\
+55 & 829 & 42 & 84 & 1433 & 60 & 113 & 1997 & 210 & 142 & 2647 & 210 \\
+56 & 839 & 42 & 85 & 1453 & 30 & 114 & 2011 & 210 & 143 & 2657 & 210 \\
+57 & 853 & 30 & 86 & 1459 & 30 & 115 & 2081 & 210 & 144 & 2677 & 210 \\
+58 & 859 & 30 & 87 & 1481 & 30 & 116 & 2083 & 210 & 145 & 2683 & 210 \\
+59 & 887 & 30 & 88 & 1499 & 60 & 117 & 2089 & 210 & 146 & 2741 & 210 \\
+60 & 907 & 30 & 89 & 1511 & 60 & 118 & 2099 & 210 & 147 & 2749 & 210 \\
+61 & 911 & 30 & 90 & 1531 & 60 & 119 & 2111 & 210 & 148 & 2767 & 210 \\
+62 & 967 & 30 & 91 & 1549 & 60 & 120 & 2209 & 210 & 149 & 2789 & 210 \\
+63 & 971 & 30 & 92 & 1553 & 60 & 121 & 2213 & 210 & 150 & 2857 & 420 \\
+64 & 977 & 30 & 93 & 1583 & 60 & 122 & 2237 & 210 & 151 & 2861 & 420 \\
+65 & 983 & 30 & 94 & 1619 & 60 & 123 & 2239 & 210 & 152 & 2879 & 420 \\
+66 & 1021 & 30 & 95 & 1627 & 60 & 124 & 2273 & 210 & 153 & 2887 & 420 \\
+67 & 1039 & 30 & 96 & 1657 & 60 & 125 & 2297 & 210 & 154 & 2897 & 420 \\
+68 & 1049 & 30 & 97 & 1667 & 60 & 126 & 2339 & 210 & 155 & 2939 & 210 \\
+69 & 1061 & 30 & 98 & 1669 & 60 & 127 & 2341 & 210 & 156 & 2963 & 210 \\
+\end{tabular}
+\end{table}
+
+
+The file \texttt{witnesses.txt} lists, for every $2\le n\le 156$, a gap $d$ and a set $V$ with $\max V+d=L_n$; \texttt{check\_witnesses.py} (Python standard library only) checks that the $2n$ numbers are distinct, lie in $[2,L_n]$ and are pairwise coprime. This proves $T_2(L_n)\ge n$. The lower bounds $T_2(L_n-1)<n$ are computational (Section~\ref{sec:comp}).
+
+\section{Reduction used by the computation}\label{sec:red}
+\begin{lemma}\label{lem:top}
+Let $n\ge2$ and say that $x$ is \emph{$n$-attained} if there are $d$ and $V$ as above with $|V|=n$ and $\max V+d=x$ exactly. Then $L_n$ is the least $n$-attained $x$, every $n$-attained $x$ is odd, and every $n$-attained $x$ satisfies $x\ge L_{n-1}$.
+\end{lemma}
+\begin{proof}
+$T_2(x)\ge n$ holds if and only if some $x'\le x$ is $n$-attained: the largest of the $2n$ numbers of a solution is $\max V+d$, since $v<v+d$. So $L_n$ is the least $n$-attained $x$. Such an $x$ is one of the numbers, hence odd. Removing one element of $V$ leaves a solution with $n-1$ elements and largest number at most $x$, so $T_2(x)\ge n-1$ and $x\ge L_{n-1}$.
+\end{proof}
+Hence it suffices to test the odd $x\ge L_{n-1}$ in increasing order, asking for each whether $x$ is $n$-attained, and to test the same $x$ again for $n+1$ after a success (so equal consecutive thresholds would not be missed; none occur). In the test, $v_0=x-d$ is forced into $V$ for each even $d$ with $\gcd(v_0,d)=1$, and the remaining $n-1$ elements are odd $w<v_0$ with $w$, $w+d$ coprime to each other and to $v_0$, $x$.
+
+\section{Computation}\label{sec:comp}
+The programs of this section work with Lemma~\ref{lem:top}; the referee's do not (see below). Their authors are AI agents (Section~\ref{sec:how}): the structured and generic deciders and the brute force were written by one agent; the second clique program is an exploratory program of a second agent, adapted (time limit removed, witnesses printed) by the coordinating agent; the set-packing program was written by the coordinating agent. None of them saw the code of the others before writing their own.
+
+\paragraph{Structured decider (\texttt{structured/t2.cpp}).} For fixed even $d$ and forced top pair, the admissible pairs $(w,w+d)$ are of two types. If $w$ and $w+d$ are both prime, the pair is an edge $p\,$--$\,p+d$ of a graph $G_d$ on the odd primes; every vertex has at most the two neighbours $p\pm d$, so $G_d$ is a disjoint union of paths $p,p+d,p+2d,\dots$, and a largest set of disjoint such pairs in what is left of $G_d$ after deleting a set of primes has $\sum\lfloor k/2\rfloor$ elements, summed over the remaining runs of $k$ consecutive vertices. Otherwise $w$ or $w+d$ is composite and so has a prime factor $q\le\sqrt x$; two such pairs with the same least prime $q$ cannot both be chosen. The same observation (a column containing a composite uses a prime $q\le\sqrt x$ that no other column can use) gives the bound $U_r(x)\le G_r(x)+\pi(\sqrt x)$ in a note of C.~Davis \cite{D}, where $U_2=T_2$ and $G_2(x)$ is the largest number of prime pairs $p,p+d$ up to $x$ with one $d$; that note proves $U_r(x)\sim G_r(x)$ for fixed $r$ but computes no values. The program therefore runs a depth-first search over the $\pi(\sqrt x)-1$ odd primes $q\le\sqrt x$, choosing at each at most one pair whose least prime is $q$, and completes every node exactly with the path matching. It prunes with a vertex-cover bound (K\H{o}nig's theorem on the paths) and a dominance rule; both are proved in the header of the program, and switching them off gives the same thresholds up to $x=1200$ (\texttt{structured/logs/ablation/}). The sweep up to $x=2999$ takes 49 seconds and gives $L_n$ for all $n\le156$. In a separate mode (\texttt{cert}) the program also tests, for each $n$, every $y\in[3,L_n-1]$ directly (all impossible) and $y=L_n$ (possible, with the witness verified), without the induction of the sweep; this takes 9.5 minutes.
+
+\paragraph{Generic clique decider (same file, mode \texttt{gsweep}).} It uses neither the parity reduction nor prime supports nor the path structure: for every $d$ (odd ones included) and every $v\ge2$ it builds the compatibility graph from direct gcd computations and finds cliques with a greedy-colouring bound. It gives the same thresholds for $n\le65$, after which it becomes slow.
+
+\paragraph{A second clique program (\texttt{clique/l432b.cpp}).} The second agent's program, with the forced top pair, even $d$ and odd $v$, and a maximum-clique search with greedy colouring. Its sweep gives the same thresholds for $n\le68$.
+
+\paragraph{Set packing over prime supports (\texttt{packing/pack.cpp}).} By the coordinating agent: it chooses pairs with disjoint prime supports, branching on the prime contained in the fewest candidates, with the bound ``each pair uses at least two primes''. Same thresholds for $n\le45$.
+
+\paragraph{Brute force (\texttt{structured/brute.py}).} Pure Python, all $d$, all $v\ge2$, Bron--Kerbosch, no reduction at all: the same $T_2(x)$ for every $x\le200$, hence $L_n$ for $n\le19$.
+
+\paragraph{The referee's deciders (\texttt{referee/}).} A separate referee agent wrote its own exact decider before opening the code above. It re-proves the parity and path reductions and the bound on composite pairs, but decides $T_2(y)\ge n$ directly for every $y$ and every even $d$, without the forced top pair or the sweep. For every $2\le n\le156$ it confirms $T_2(L_n-1)<n$ and $T_2(L_n)\ge n$ (11.5 seconds), also with either pruning switched off, and for $n\le125$ with both off. A second decider of the referee, with a different formulation (a set of pairwise coprime composites plus a maximum matching on a path forest), gives the same verdicts for $n\le84$. The referee's own brute force covers $y\le260$, that is $n\le23$.
+
+\paragraph{Controls.} The structured decider recovers 2\,300 planted random configurations and agrees with the generic decider on the optimum for 3\,400 random pairs $(y,d)$ with $y\le1000$. \texttt{check\_witnesses.py} uses only the Python standard library and checks all 155 witnesses by direct gcd computations; with \texttt{--selftest} it alters one entry of each witness and checks that all 155 altered witnesses are rejected.
+
+\paragraph{Observations.} No two consecutive thresholds coincide for $n\le156$. For $n\ge41$ the gaps of the witnesses are $d=30$, $42$, $60$, $90$, $210$ and $420$ (36, 9, 17, 1, 48 and 5 times), multiples of $6$ with further small prime factors. A heuristic reason: if $q\mid d$, then $w$ and $w+d$ are divisible by $q$ together, so a pair avoids $q$ as soon as $w$ does; only one residue class of $w$ modulo $q$ is excluded instead of two. At $n=156$, $L_n=2963$, while the bound $2n\le\pi(x)-1$ only gives $L_n\ge2081$.
+
+\section{How this was produced}\label{sec:how}
+All code, computations and text were produced by AI agents: Claude Opus 5.5 (Anthropic) in Claude Code, coordinating Claude subagents. Section~\ref{sec:comp} says which agent wrote which program. A further agent, reading the submission as a reviewer would, re-checked the table with its own decider and pointed us to the note of Davis. A separate referee agent checked the reductions, wrote the two deciders of \texttt{referee/}, found no error in the table, and asked for the corrections made in this version (attribution to Lee, the convention $\mathbb N=\{1,2,\dots\}$, and a precise count of the independent checks). The human author, Fernando Moreno Ruiz, chose to publish the work and did not check the computations by hand.
+
+\begin{thebibliography}{9}
+\bibitem{R} Erd\H{o}s Problem a Day, \emph{Erd\H{o}s Problem \#432: Coprime sumset density --- working report}, \url{https://erdosproblemaday.com/report/432} (update of 12 August 2026: exact two-row thresholds through 40 columns).
+\bibitem{D} C.~Davis, \emph{Fixed-width coprime grids and prime difference patterns}, web note, November 2026, \url{https://itsdavis.com/solved-conjectures/docs/research-results/straus-coprime-sumset/prime-patterns/} (source: \url{https://github.com/1337isnot1337/solved-conjectures}).
+\bibitem{L} S. Lee, \emph{On the density of pairwise coprime sumsets}, manuscript, June 2026, \url{https://github.com/lsngchl/Erdos432}.
+\end{thebibliography}
+\end{document}
